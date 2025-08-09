@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "name": "omar ahmed said shaltoot",
+        "email": "20225281@fue.edu.eg",
+        "age": 21
+    },
+    {
+        "id": 2,
+        "name": "John Doe",
+        "email": "john.doe@example.com",
+        "age": 25
+    }
+]

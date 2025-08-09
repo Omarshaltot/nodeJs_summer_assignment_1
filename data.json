@@ -1,0 +1,9 @@
+{
+    "message": "Hello from data.json",
+    "timestamp": "2025-08-10",
+    "data": {
+        "course": "Node.js",
+        "assignment": "Assignment #1",
+        "student": "omar ahmed said shaltoot"
+    }
+}
